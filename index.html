@@ -75,7 +75,7 @@
   .courses .filters{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:1px 1px 5px;scrollbar-width:thin}
   .courses .filter{flex:0 0 auto}
 }
-</style>\n</head>
+</style></head>
 
 <body>
 <div id="readingProgress" aria-hidden="true"></div>
@@ -1270,7 +1270,7 @@ document.addEventListener("DOMContentLoaded", function () {
 .academy-header__nav{flex:1 1 auto!important}
 .academy-header__cta--top{position:relative!important;inset:auto!important;top:auto!important;transform:none!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;flex:0 0 auto!important;width:auto!important;min-height:42px!important;margin:0!important;padding:0 17px!important;white-space:nowrap!important;border-radius:999px!important}
 .academy-header__cta--top:hover{transform:translateY(-2px)!important}
-.academy-header__toggle{display:none!important;flex:0 0 44px!important;width:55px!important;height:44px!important;align-items:center!important;justify-content:center!important;padding:0!important}
+.academy-header__toggle{display:none!important;flex:0 0 44px!important;width:44px!important;height:44px!important;align-items:center!important;justify-content:center!important;padding:0!important}
 @media(max-width:1120px){
   .academy-header__inner{min-height:74px!important;gap:12px!important}
   .academy-header__nav{display:none!important;position:absolute!important;top:100%!important;left:0!important;right:0!important;width:100%!important;max-height:calc(100vh - 74px)!important;max-height:calc(100dvh - 74px)!important;overflow-y:auto!important;flex-direction:column!important;align-items:stretch!important;padding:12px 18px 18px!important;background:#eaf6ed!important;border:1px solid #d5e8d9!important;border-top:0!important;border-radius:0 0 15px 15px!important;box-shadow:0 16px 28px rgba(20,45,32,.13)!important}
@@ -1326,6 +1326,111 @@ document.addEventListener("DOMContentLoaded", function () {
   }
   .academy-header__cta--top{
     flex:0 0 auto!important;
+  }
+}
+</style>
+
+
+<style id="academy-visit-site-button-refined">
+/* Visit Site button: wider, shorter and balanced */
+.academy-header__cta--top{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:9px!important;
+  min-width:118px!important;
+  min-height:34px!important;
+  height:34px!important;
+  padding:0 21px!important;
+  border-radius:999px!important;
+  font-size:11px!important;
+  font-weight:800!important;
+  line-height:1!important;
+  letter-spacing:.15px!important;
+  white-space:nowrap!important;
+  box-sizing:border-box!important;
+  box-shadow:0 4px 12px rgba(150,112,39,.16),inset 0 1px rgba(255,255,255,.65)!important;
+  transition:background .25s ease,box-shadow .25s ease,transform .25s ease!important;
+}
+.academy-header__cta--top span{
+  font-size:14px!important;
+  line-height:1!important;
+  margin:0!important;
+}
+.academy-header__cta--top:hover{
+  transform:translateY(-1px)!important;
+  box-shadow:0 6px 16px rgba(150,112,39,.22)!important;
+}
+@media(max-width:700px){
+  .academy-header__cta--top{
+    min-width:124px!important;
+    min-height:32px!important;
+    height:32px!important;
+    padding:0 20px!important;
+    font-size:10px!important;
+    gap:9px!important;
+  }
+}
+@media(max-width:390px){
+  .academy-header__cta--top{
+    min-width:116px!important;
+    min-height:31px!important;
+    height:31px!important;
+    padding:0 17px!important;
+  }
+}
+</style>
+
+
+<style id="academy-visit-site-mobile-alignment-only">
+/* Mobile only: vertically center the Visit Site button in the header */
+@media (max-width:700px){
+  .academy-header__inner{
+    align-items:center!important;
+  }
+  .academy-header__cta--top{
+    align-self:center!important;
+    position:relative!important;
+    top:auto!important;
+    bottom:auto!important;
+    transform:none!important;
+    margin-top:0!important;
+    margin-bottom:0!important;
+    vertical-align:middle!important;
+  }
+}
+</style>
+
+
+<style id="final-banner-mobile-center-short-cta">
+/* Mobile only: center the final banner content and keep its CTA compact */
+@media (max-width:700px){
+  .final-banner .final-banner-inner{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    justify-content:center!important;
+    gap:18px!important;
+    text-align:center!important;
+  }
+  .final-banner .final-banner-inner > div{
+    width:100%!important;
+    max-width:520px!important;
+    margin:0 auto!important;
+    text-align:center!important;
+  }
+  .final-banner .final-banner-inner .btn{
+    display:inline-flex!important;
+    align-self:center!important;
+    width:auto!important;
+    min-width:0!important;
+    max-width:fit-content!important;
+    min-height:40px!important;
+    height:40px!important;
+    padding:0 22px!important;
+    margin:0 auto!important;
+    flex:0 0 auto!important;
+    white-space:nowrap!important;
   }
 }
 </style>
